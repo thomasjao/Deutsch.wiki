@@ -1,0 +1,17 @@
+## Wörter
+
+* [abschnitt-1]()
+* [abschnitt-2]()
+* [abschnitt-3](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-3.csv)
+* [abschnitt-4](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-4.csv)
+* [abschnitt-5](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-5.csv)
+* [abschnitt-6](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-6.csv)
+* [abschnitt-7](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-7.csv)
+* [abschnitt-8](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-8.csv)
+* [abschnitt-9]()
+* [abschnitt-10](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-10.csv)
+* [abschnitt-11](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-11.csv)
+* [abschnitt-12](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-12.csv)
+* [abschnitt-13](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-13.csv)
+* [abschnitt-14](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-14.csv)
+* [abschnitt-15](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-15.csv)
