@@ -96,3 +96,78 @@ Liberia | der Liberier | liberisch
 Libyen | der Libyer | libysch
 Liechtenstein | der Liechtensteiner | liechtensteinisch
 Luxemburg | der Luxemburger | luxemburgisch
+
+### M
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
+Madagaskar | der Madegasse | madegassisch
+Malaysia | der Malaie | malaisch
+Marokko | der Marokkaner |marokkanisch
+Mexiko | der Mexikaner | mexikanisch
+Monaco | der Monegasse | monegassisch
+Mongolische Volksrepublik | der Mongole | mongolisch
+
+### N
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
+Nepal | der nepalese | nepalesisch
+Neuseeland | der Neuseeländer | neuseeländisch
+Nicaragua | der Nicaraguaner | nicaraguanisch
+die Niederlande | der Niederländer (Holländer) | niederländisch (holländisch)
+Nigeria | der Nigerianer | nigerianisch
+Norwegen | der Norweger | norwegisch
+
+### O
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
+Österreich | der Österreicher | österreichisch
+
+### P
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
+Pakistan | der Pakistaner | pakistanisch
+Panama | der Panamaer | panamanisch
+Paraguay | der Paraguayaner | paraguayanisch
+Peru | der Peruaner | peruanisch
+die Philippinen | der Filipino | philippinisch
+Polen | der Pole | polnisch
+Portugal | der Portugiese | portugiesisch
+
+### R
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
+Rumänien | der Rumäne | rumaänisch
+
+### S
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
+Salvador | der Salvadorianer | salvadorianisch
+Saudi(sch)-Arabien | der Saudi(sch)-Araber | saudi-(sch)-arabisch
+Schweden | der Schwede | schwedisch
+die Schweiz | der Schweizer | schweizerisch
+Siam s. Thailand | ? | ?
+die Sowjetunion | der Sowjetrusse (der Sowjetbürger) | sowjerisch
+Spanien | der Spanier | spanisch
+Sudan | der Sudanese | sudanesisch
+die Südafrikanische Republik | der Südafrikaner | südafrikanisch
+Syrien | der Syrer | syrisch
+
+### T
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
+Tansania | der Tansanier | tansanisch
+Thailand | der Thailänder | thailändisch
+Togo | der Togolese | togolesisch
+die Tschechoslowakei | der Tschechoslowake | tschechoslowakisch
+die Türkei | der Türke | türkisch
+Tunesien | der Tunesier | tunesisch
+
+### U
+Ungarn | der Ungar | ungarisch
+Uruguay | der Uruguayer | uruguayisch
+
+### V
+der Vatikan | --- | vatikanisch
+die Vereinigten Staaten (von Amerika) | der Amerikaner | amerikanisch
+Venezuela | der Venezolaner | venezolanisch
+Vietnam | der Vietnamese | vietnamesisch
