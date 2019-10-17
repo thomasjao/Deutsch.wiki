@@ -163,10 +163,14 @@ die Türkei | der Türke | türkisch
 Tunesien | der Tunesier | tunesisch
 
 ### U
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
 Ungarn | der Ungar | ungarisch
 Uruguay | der Uruguayer | uruguayisch
 
 ### V
+Ländernamen | abgeleitete Nationalitätsnomen | Nationaliadjektive
+------------|--------------------------------|-------------------
 der Vatikan | --- | vatikanisch
 die Vereinigten Staaten (von Amerika) | der Amerikaner | amerikanisch
 Venezuela | der Venezolaner | venezolanisch
