@@ -1,7 +1,7 @@
 ## Wörter
 
-* [abschnitt-1]()
-* [abschnitt-2](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-1.csv)
+* [abschnitt-1](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-1.csv)
+* [abschnitt-2](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-2.csv)
 * [abschnitt-3](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-3.csv)
 * [abschnitt-4](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-4.csv)
 * [abschnitt-5](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-5.csv)
