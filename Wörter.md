@@ -15,3 +15,5 @@
 * [abschnitt-13](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-13.csv)
 * [abschnitt-14](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-14.csv)
 * [abschnitt-15](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-15.csv)
+* [abschnitt-16]()
+* [abschnitt-17](https://github.com/thomasjao/Deutsch/blob/master/w%C3%B6rter/abschnitt-17.csv)
